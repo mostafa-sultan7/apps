@@ -3,331 +3,268 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mostafa Sultan · Android apps</title>
-<meta name="description" content="15 free, offline Android apps by Mostafa Sultan: budgeting, expenses, habits, QR codes, English vocabulary and more. No account, no ads, no tracking.">
-<style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#16181d;--mute:#5b6270;--line:#e3e6eb;--accent:#2f5bea;--accent-ink:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#111318;--card:#1a1d24;--ink:#eceef2;--mute:#9aa1ad;--line:#2a2e37;--accent:#6d8dff;--accent-ink:#0b0d12}}
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-.wrap{max-width:1120px;margin:0 auto;padding:32px 20px 64px}
-h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 8px}
-.lead{color:var(--mute);max-width:60ch;margin:0 0 8px}
-.ar{direction:rtl;text-align:right;color:var(--mute);margin:0 0 24px}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
-.filters button{font:inherit;font-size:14px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
-.app{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
-.app header{display:flex;gap:14px;align-items:center}
-.icon{border-radius:16px;flex:none}
-h2{font-size:20px;margin:0}
-.tag{margin:2px 0 0;color:var(--mute);font-size:14px}
-.brief{margin:0}
-.shots{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
-.shots img{height:240px;width:auto;border-radius:10px;border:1px solid var(--line);scroll-snap-align:start;flex:none}
-details summary{cursor:pointer;color:var(--mute);font-size:14px}
-details p{margin:8px 0 0;font-size:15px}
-.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:auto}
-.dl{background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:10px}
-.dl:focus-visible,.pp:focus-visible,.filters button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.pp{color:var(--mute);font-size:14px}
-.meta{margin:0;font-size:12px;color:var(--mute);word-break:break-all}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-.install{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin:40px 0 0}
-.install h2{margin-bottom:8px}
-.install ol{padding-left:20px;margin:0}
-.install .ar ol{padding-right:20px;padding-left:0}
-footer{color:var(--mute);font-size:14px;margin-top:32px}
-</style>
+<title>Sultan Apps · Free offline Android apps</title>
+<meta name="description" content="15 free Android apps that work fully offline: budgeting, expenses, habits, focus, QR codes, English vocabulary and more. No account, no ads, no tracking.">
+<link rel="canonical" href="https://mostafa-sultan7.github.io/apps/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sultan Apps · Free offline Android apps">
+<meta property="og:description" content="15 free Android apps that work fully offline: budgeting, expenses, habits, focus, QR codes, English vocabulary and more. No account, no ads, no tracking.">
+<meta property="og:url" content="https://mostafa-sultan7.github.io/apps/">
+<meta property="og:image" content="https://mostafa-sultan7.github.io/apps/img/qrly/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1a5cff">
+<link rel="stylesheet" href="assets/store.css">
 </head>
 <body>
-<div class="wrap">
-<h1>Free, offline Android apps</h1>
-<p class="lead">15 small apps by Mostafa Sultan. Everything stays on your phone: no account, no ads and no tracking.</p>
-<p class="ar" lang="ar">١٥ تطبيق أندرويد مجاني يشتغلوا من غير إنترنت. بياناتك على موبايلك بس: من غير حساب، ومن غير إعلانات أو تتبّع.</p>
-<nav class="filters" aria-label="Filter by category"><button type="button" data-f="All" aria-pressed="true">All</button><button type="button" data-f="Education">Education</button><button type="button" data-f="Finance">Finance</button><button type="button" data-f="Lifestyle">Lifestyle</button><button type="button" data-f="Productivity">Productivity</button><button type="button" data-f="Tools">Tools</button></nav>
-<main class="grid">
-<article class="app" id="spendwise" data-cat="Finance">
-  <header>
-    <img class="icon" src="img/spendwise/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Spendwise</h2>
-      <p class="tag">Finance · Version 1.0.0 · 54 MB</p>
-    </div>
-  </header>
-  <p class="brief">Track income and expenses offline, with budgets, reports and recurring entries.</p>
-  <div class="shots"><img src="img/spendwise/1-dashboard.jpg" alt="Spendwise screenshot 1" loading="lazy" width="180" height="320"><img src="img/spendwise/2-history.jpg" alt="Spendwise screenshot 2" loading="lazy" width="180" height="320"><img src="img/spendwise/3-reports.jpg" alt="Spendwise screenshot 3" loading="lazy" width="180" height="320"><img src="img/spendwise/4-categories.jpg" alt="Spendwise screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Spendwise gives you a clear picture of where your money goes. Record income and expenses in seconds, sort them into categories and keep an eye on your monthly budget, without an account and without an internet connection. Everything you enter stays on your phone.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Spendwise-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.spendwise/">Privacy policy</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href=""><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M10 11.5h12l-1.2 11a2 2 0 0 1-2 1.8h-5.6a2 2 0 0 1-2-1.8z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M13 11.5V10a3 3 0 0 1 6 0v1.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span>Sultan Apps</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#categories">Categories</a>
+      <a href="install/">How to install</a>
+    </nav>
+    <form class="search" action="" role="search">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" name="q" placeholder="Search apps" aria-label="Search apps" autocomplete="off">
+    </form>
   </div>
-  <p class="meta">Package <code>com.mostafasultan.spendwise</code><br>SHA-256 <code class="sha">6401ab48335fddbf4bd6328fa1764cf182d5ac1e4f3a8cb8aa393350b7e6195f</code></p>
-</article>
-<article class="app" id="budgetly" data-cat="Finance">
-  <header>
-    <img class="icon" src="img/budgetly/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Budgetly</h2>
-      <p class="tag">Finance · Version 1.0.0 · 54 MB</p>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow">Free Android apps</p>
+      <h1>Useful apps that keep your data on your phone.</h1>
+      <p class="lead">15 focused apps for money, habits, learning and everyday tasks. Every one works fully offline, with no sign-up, no ads and no tracking.</p>
+      <div class="hero-cta"><a class="btn" href="#apps">Browse apps</a><a class="btn ghost" href="install/">How to install</a></div>
+      <ul class="stats">
+        <li><strong>15</strong><span>apps</span></li>
+        <li><strong>100%</strong><span>offline</span></li>
+        <li><strong>0</strong><span>ads or trackers</span></li>
+      </ul>
     </div>
-  </header>
-  <p class="brief">Plan a monthly budget by category, log spending and stay within your limits.</p>
-  <div class="shots"><img src="img/budgetly/1-dashboard.jpg" alt="Budgetly screenshot 1" loading="lazy" width="180" height="320"><img src="img/budgetly/2-budgets.jpg" alt="Budgetly screenshot 2" loading="lazy" width="180" height="320"><img src="img/budgetly/3-overview.jpg" alt="Budgetly screenshot 3" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Budgetly helps you give every part of your income a job. Split your monthly money across spending categories, record what you actually spend and see at a glance which categories are on track and which need attention. It works without an account and without an internet connection.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Budgetly-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.budgetly/">Privacy policy</a>
+    <div class="hero-art" aria-hidden="true"><img src="img/budgetly/s1.jpg" alt="" width="216" height="384"><img src="img/qrly/s1.jpg" alt="" width="216" height="384"><img src="img/habitual/s1.jpg" alt="" width="216" height="384"></div>
   </div>
-  <p class="meta">Package <code>com.mostafasultan.budgetly</code><br>SHA-256 <code class="sha">0e23c7f6b90c444ecadf5bcf42a9174f8f630b971d3a52a88e4ee44e8f598de6</code></p>
-</article>
-<article class="app" id="splitly" data-cat="Finance">
-  <header>
-    <img class="icon" src="img/splitly/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Splitly</h2>
-      <p class="tag">Finance · Version 1.0.0 · 54 MB</p>
-    </div>
-  </header>
-  <p class="brief">Split costs with friends, roommates and trips, and see who owes whom, offline.</p>
-  <div class="shots"><img src="img/splitly/1-groups.jpg" alt="Splitly screenshot 1" loading="lazy" width="180" height="320"><img src="img/splitly/2-group.jpg" alt="Splitly screenshot 2" loading="lazy" width="180" height="320"><img src="img/splitly/3-balances.jpg" alt="Splitly screenshot 3" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Splitly takes the awkward maths out of shared costs. Whether it is a trip with friends, a shared apartment or a dinner out, record who paid, choose who shared, and Splitly works out a simple plan for settling up. No accounts, no invitations and no internet connection needed: one phone keeps the whole group&#x27;s record.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Splitly-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.splitly/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.splitly</code><br>SHA-256 <code class="sha">05a9d0df20bda4e99d65042daabdc7341b0b92c7d802ea7d3581b5870d02c686</code></p>
-</article>
-<article class="app" id="subly" data-cat="Finance">
-  <header>
-    <img class="icon" src="img/subly/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Subly</h2>
-      <p class="tag">Finance · Version 1.0.0 · 55 MB</p>
-    </div>
-  </header>
-  <p class="brief">Track subscriptions, see their real monthly cost and get renewal reminders.</p>
-  <div class="shots"><img src="img/subly/1-dashboard.jpg" alt="Subly screenshot 1" loading="lazy" width="180" height="320"><img src="img/subly/2-subscriptions.jpg" alt="Subly screenshot 2" loading="lazy" width="180" height="320"><img src="img/subly/3-calendar.jpg" alt="Subly screenshot 3" loading="lazy" width="180" height="320"><img src="img/subly/4-stats.jpg" alt="Subly screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Subly shows you what your subscriptions really cost and reminds you before each one renews. Streaming, music, internet, the gym, apps: add them once and see your total monthly and yearly cost, what is due this week and which plans cost you the most. No account and no internet connection needed.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Subly-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.subly/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.subly</code><br>SHA-256 <code class="sha">d210ea7d44b597bd4bf73368865a9100e0b79df6d9ffded73b336f4d399b23d6</code></p>
-</article>
-<article class="app" id="stash" data-cat="Finance">
-  <header>
-    <img class="icon" src="img/stash/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Stash</h2>
-      <p class="tag">Finance · Version 1.0.0 · 54 MB</p>
-    </div>
-  </header>
-  <p class="brief">Save toward several goals at once, see what it takes and celebrate milestones.</p>
-  <div class="shots"><img src="img/stash/1-goals.jpg" alt="Stash screenshot 1" loading="lazy" width="180" height="320"><img src="img/stash/2-goal-detail.jpg" alt="Stash screenshot 2" loading="lazy" width="180" height="320"><img src="img/stash/3-history.jpg" alt="Stash screenshot 3" loading="lazy" width="180" height="320"><img src="img/stash/4-stats.jpg" alt="Stash screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Stash turns big plans into small, doable steps. Whether you are saving for a car, a new phone, an emergency fund, a trip, a wedding or a home, create a goal, log what you put aside and Stash shows how far you have come and what it will take to get there. No account and no internet connection needed.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Stash-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.stash/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.stash</code><br>SHA-256 <code class="sha">04f583b3e6345b2feedcd64e5a79bd45703251b0df74d2803e63cbc06c7bfa25</code></p>
-</article>
-<article class="app" id="loanly" data-cat="Tools">
-  <header>
-    <img class="icon" src="img/loanly/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Loanly</h2>
-      <p class="tag">Tools · Version 1.0.0 · 54 MB</p>
-    </div>
-  </header>
-  <p class="brief">Calculate installments, total interest and a full payment schedule, offline.</p>
-  <div class="shots"><img src="img/loanly/1-calculator.jpg" alt="Loanly screenshot 1" loading="lazy" width="180" height="320"><img src="img/loanly/2-result.jpg" alt="Loanly screenshot 2" loading="lazy" width="180" height="320"><img src="img/loanly/3-schedule.jpg" alt="Loanly screenshot 3" loading="lazy" width="180" height="320"><img src="img/loanly/4-saved.jpg" alt="Loanly screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Loanly helps you understand the numbers behind any installment plan before you sign anything. Enter an amount, a rate and a duration to see the installment, the total interest and the total cost, then explore the full payment schedule and compare different scenarios side by side. Everything is calculated on your phone, with no account and no internet connection.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Loanly-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.loanly/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.loanly</code><br>SHA-256 <code class="sha">eeb1d728bbfa354f0d9719cb3c6ddfc72d2c256ee8ccad497c2f4f9b9ce82161</code></p>
-</article>
-<article class="app" id="garage" data-cat="Lifestyle">
-  <header>
-    <img class="icon" src="img/garage/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Garage</h2>
-      <p class="tag">Lifestyle · Version 1.0.0 · 55 MB</p>
-    </div>
-  </header>
-  <p class="brief">Log fuel, expenses and maintenance for your cars, with service reminders.</p>
-  <div class="shots"><img src="img/garage/1-garage.jpg" alt="Garage screenshot 1" loading="lazy" width="180" height="320"><img src="img/garage/2-vehicle.jpg" alt="Garage screenshot 2" loading="lazy" width="180" height="320"><img src="img/garage/3-fuel-log.jpg" alt="Garage screenshot 3" loading="lazy" width="180" height="320"><img src="img/garage/4-reminders.jpg" alt="Garage screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Garage keeps every cost of owning a car in one place. Log fill-ups, expenses and services for one or more vehicles and see your real fuel consumption, your cost per kilometre and which maintenance is coming up next. It works without an account and without an internet connection.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Garage-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.garage/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.garage</code><br>SHA-256 <code class="sha">df2daa9b2231e983bcb221baa461ee08d0192a039975786b203b8e57c599ee54</code></p>
-</article>
-<article class="app" id="habitual" data-cat="Productivity">
-  <header>
-    <img class="icon" src="img/habitual/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Habitual</h2>
-      <p class="tag">Productivity · Version 1.0.0 · 55 MB</p>
-    </div>
-  </header>
-  <p class="brief">Build good habits with daily check-offs, streaks, a heatmap and reminders.</p>
-  <div class="shots"><img src="img/habitual/1-today.jpg" alt="Habitual screenshot 1" loading="lazy" width="180" height="320"><img src="img/habitual/2-habit.jpg" alt="Habitual screenshot 2" loading="lazy" width="180" height="320"><img src="img/habitual/3-calendar.jpg" alt="Habitual screenshot 3" loading="lazy" width="180" height="320"><img src="img/habitual/4-stats.jpg" alt="Habitual screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Habitual helps you turn small daily actions into lasting habits. Check off what you did today, count progress toward targets like pages read or glasses of water, and watch your streaks grow on a calendar heatmap. No account and no internet connection needed.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Habitual-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.habitual/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.habitual</code><br>SHA-256 <code class="sha">6ed245847f1e552037fe99375ba11deb241562328e50be49beb1e9008eaa4673</code></p>
-</article>
-<article class="app" id="basket" data-cat="Lifestyle">
-  <header>
-    <img class="icon" src="img/basket/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Basket</h2>
-      <p class="tag">Lifestyle · Version 1.0.0 · 54 MB</p>
-    </div>
-  </header>
-  <p class="brief">Shopping lists with quick add, a large-text shopping mode and running totals.</p>
-  <div class="shots"><img src="img/basket/1-home.jpg" alt="Basket screenshot 1" loading="lazy" width="180" height="320"><img src="img/basket/2-list.jpg" alt="Basket screenshot 2" loading="lazy" width="180" height="320"><img src="img/basket/3-shopping.jpg" alt="Basket screenshot 3" loading="lazy" width="180" height="320"><img src="img/basket/4-history.jpg" alt="Basket screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Basket makes shopping trips faster and calmer. Add items in a second, check them off in a distraction-free shopping mode and always know roughly what the trip will cost. Every change is saved instantly on your phone, with no account and no internet connection, so it works even in a supermarket with no signal.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Basket-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.basket/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.basket</code><br>SHA-256 <code class="sha">65e0ff6e9e6bdf127c2d7c9e3e9dc7e9786f3cbb7e81c81807752bce502fa789</code></p>
-</article>
-<article class="app" id="covered" data-cat="Tools">
-  <header>
-    <img class="icon" src="img/covered/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Covered</h2>
-      <p class="tag">Tools · Version 1.0.0 · 55 MB</p>
-    </div>
-  </header>
-  <p class="brief">Keep receipts and warranty dates in one place, with reminders before they end.</p>
-  <div class="shots"><img src="img/covered/1-dashboard.jpg" alt="Covered screenshot 1" loading="lazy" width="180" height="320"><img src="img/covered/2-products.jpg" alt="Covered screenshot 2" loading="lazy" width="180" height="320"><img src="img/covered/3-product.jpg" alt="Covered screenshot 3" loading="lazy" width="180" height="320"><img src="img/covered/4-calendar.jpg" alt="Covered screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Covered keeps track of what you bought, how long it is covered and where the receipt is. Add a product, attach a photo of the receipt or the warranty card, and Covered reminds you before the warranty runs out, so you never miss a repair or replacement you were entitled to. No account and no internet connection needed.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Covered-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.covered/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.covered</code><br>SHA-256 <code class="sha">20b596cd17c03b4582ebf7118bf819a867922af2be1d12650e9c9d89059da250</code></p>
-</article>
-<article class="app" id="qrly" data-cat="Tools">
-  <header>
-    <img class="icon" src="img/qrly/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>QRly</h2>
-      <p class="tag">Tools · Version 1.0.0 · 65 MB</p>
-    </div>
-  </header>
-  <p class="brief">Scan and create QR codes on your phone: links, Wi-Fi, contacts, text and more.</p>
-  <div class="shots"><img src="img/qrly/1-home.jpg" alt="QRly screenshot 1" loading="lazy" width="180" height="320"><img src="img/qrly/2-create.jpg" alt="QRly screenshot 2" loading="lazy" width="180" height="320"><img src="img/qrly/3-preview.jpg" alt="QRly screenshot 3" loading="lazy" width="180" height="320"><img src="img/qrly/4-library.jpg" alt="QRly screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>QRly scans and creates QR codes entirely on your phone. Share your Wi-Fi with guests, turn a contact card into a code, or scan a code safely, with no online QR services involved and no link ever opening without your confirmation. No account and no internet connection needed.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/QRly-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.qrly/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.qrly</code><br>SHA-256 <code class="sha">6e4f381e7d5c2970d93e904cf859445965f567f013ec9ab57630c20c7e3981d1</code></p>
-</article>
-<article class="app" id="devpocket" data-cat="Education">
-  <header>
-    <img class="icon" src="img/devpocket/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Dev Pocket</h2>
-      <p class="tag">Education · Version 1.0.0 · 49 MB</p>
-    </div>
-  </header>
-  <p class="brief">58 offline developer cheat sheets: code examples, outputs and common mistakes.</p>
-  <div class="shots"><img src="img/devpocket/1-home.jpg" alt="Dev Pocket screenshot 1" loading="lazy" width="180" height="320"><img src="img/devpocket/2-category.jpg" alt="Dev Pocket screenshot 2" loading="lazy" width="180" height="320"><img src="img/devpocket/3-topic.jpg" alt="Dev Pocket screenshot 3" loading="lazy" width="180" height="320"><img src="img/devpocket/4-topic-code.jpg" alt="Dev Pocket screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Dev Pocket is a fast, fully offline cheat-sheet library for software developers. Each of its 58 topics across 14 categories gives you a short explanation, a syntax-highlighted code example, the output it produces, the common mistakes to avoid and related topics to read next. Handy for a quick refresher before an interview, on a commute or anywhere without a connection.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Dev-Pocket-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.devpocket/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.devpocket</code><br>SHA-256 <code class="sha">dd6c9269cd469c4bdcb842422e594222b522a1e90df016ef5ad8ee72e4e53184</code></p>
-</article>
-<article class="app" id="englishpocket" data-cat="Education">
-  <header>
-    <img class="icon" src="img/englishpocket/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>English Pocket</h2>
-      <p class="tag">Education · Version 1.0.0 · 55 MB</p>
-    </div>
-  </header>
-  <p class="brief">Learn English words and idioms with Arabic meanings, flashcards and quizzes.</p>
-  <div class="shots"><img src="img/englishpocket/1-home.jpg" alt="English Pocket screenshot 1" loading="lazy" width="180" height="320"><img src="img/englishpocket/2-learn.jpg" alt="English Pocket screenshot 2" loading="lazy" width="180" height="320"><img src="img/englishpocket/3-words.jpg" alt="English Pocket screenshot 3" loading="lazy" width="180" height="320"><img src="img/englishpocket/4-quiz.jpg" alt="English Pocket screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>English Pocket helps Arabic speakers build a practical English vocabulary, a few minutes a day. It includes 80 carefully chosen words, phrases and idioms in 10 categories, each with an Arabic translation, an English definition, an example sentence, its part of speech, a difficulty level and a pronunciation guide. A short daily session uses spaced repetition, so you review each word just before you would forget it.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/English-Pocket-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.englishpocket/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.englishpocket</code><br>SHA-256 <code class="sha">398639a76a6b3b21f92765ce3dfb6dacd2b61917df995235e1c5fe402a72d56c</code></p>
-</article>
-<article class="app" id="factly" data-cat="Education">
-  <header>
-    <img class="icon" src="img/factly/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Factly</h2>
-      <p class="tag">Education · Version 1.0.0 · 49 MB</p>
-    </div>
-  </header>
-  <p class="brief">61 short, sourced facts in 10 categories, with a new fact of the day, offline.</p>
-  <div class="shots"><img src="img/factly/1-home.jpg" alt="Factly screenshot 1" loading="lazy" width="180" height="320"><img src="img/factly/2-fact.jpg" alt="Factly screenshot 2" loading="lazy" width="180" height="320"><img src="img/factly/3-categories.jpg" alt="Factly screenshot 3" loading="lazy" width="180" height="320"><img src="img/factly/4-search.jpg" alt="Factly screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Factly brings you short, surprising facts you can actually trust. Each of its 61 facts comes with a clear explanation and a named source, from space agencies and weather services to encyclopedias and peer-reviewed studies. Read one fact a day, or dive into a category whenever you have a spare minute, with no account and no internet connection.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Factly-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.factly/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.factly</code><br>SHA-256 <code class="sha">d47bf2e451364fd3225db2c25431e6fd0639f0ad60b7fcd022fe86c3b5c51e47</code></p>
-</article>
-<article class="app" id="pomodorofocus" data-cat="Productivity">
-  <header>
-    <img class="icon" src="img/pomodorofocus/icon.png" alt="" width="64" height="64">
-    <div>
-      <h2>Pomodoro Focus</h2>
-      <p class="tag">Productivity · Version 1.0.0 · 58 MB</p>
-    </div>
-  </header>
-  <p class="brief">Focus timer with breaks, session history, statistics and background sounds.</p>
-  <div class="shots"><img src="img/pomodorofocus/1-timer.jpg" alt="Pomodoro Focus screenshot 1" loading="lazy" width="180" height="320"><img src="img/pomodorofocus/2-break.jpg" alt="Pomodoro Focus screenshot 2" loading="lazy" width="180" height="320"><img src="img/pomodorofocus/3-settings.jpg" alt="Pomodoro Focus screenshot 3" loading="lazy" width="180" height="320"><img src="img/pomodorofocus/4-stats.jpg" alt="Pomodoro Focus screenshot 4" loading="lazy" width="180" height="320"></div>
-  <details><summary>About this app</summary><p>Pomodoro Focus helps you work in calm, focused blocks with regular breaks. Start a session, put your phone down, and the timer keeps accurate time even if you switch apps, lock the screen or restart your phone. When a session or break ends, you get an alert, and every completed session is added to your history and statistics. No account and no internet connection needed.</p></details>
-  <div class="actions">
-    <a class="dl" href="https://github.com/mostafa-sultan7/apps/releases/download/v1.0.0/Pomodoro-Focus-1.0.0.apk" download>Download APK</a>
-    <a class="pp" href="https://mostafa-sultan7.github.io/apps-privacy/com.mostafasultan.pomodorofocus/">Privacy policy</a>
-  </div>
-  <p class="meta">Package <code>com.mostafasultan.pomodorofocus</code><br>SHA-256 <code class="sha">ac1bc427f96b64d94c87db1b143e233549c33955a16c8aceb810403fe61d27e7</code></p>
-</article></main>
-<section class="install" id="install">
-<h2>How to install</h2>
-<ol>
-<li>Tap <strong>Download APK</strong> on your Android phone (Android 7.0 or newer).</li>
-<li>Open the downloaded file. If Android asks, allow your browser to install unknown apps.</li>
-<li>Tap <strong>Install</strong>. Updates are posted on this page.</li>
-</ol>
-<div class="ar" lang="ar">
-<h2>طريقة التثبيت</h2>
-<ol>
-<li>اضغط <strong>Download APK</strong> من موبايل أندرويد (أندرويد 7 أو أحدث).</li>
-<li>افتح الملف بعد ما ينزل. لو أندرويد طلب إذن، اسمح للمتصفح إنه يثبّت تطبيقات من مصادر غير معروفة.</li>
-<li>اضغط <strong>Install</strong>. التحديثات بتتنشر على الصفحة دي.</li>
-</ol>
-</div>
-<p class="meta">You can check a download against the SHA-256 shown on its card.</p>
 </section>
-<footer>Contact: <a href="mailto:mostafasultandev@gmail.com">mostafasultandev@gmail.com</a></footer>
-</div>
-<script>
-const btns=[...document.querySelectorAll('.filters button')];
-btns.forEach(b=>b.addEventListener('click',()=>{
-  btns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-  document.querySelectorAll('.app').forEach(a=>{a.hidden=!(b.dataset.f==='All'||a.dataset.cat===b.dataset.f);});
-}));
-</script>
+
+<section class="wrap block">
+  <div class="sec-head"><h2>Featured</h2></div>
+  <div class="feats"><a class="feat" href="app/qrly/">
+  <span class="feat-text">
+    <span class="eyebrow">Tools</span>
+    <span class="feat-name">QRly</span>
+    <span class="feat-sub">Scan and create QR codes on your phone: links, Wi-Fi, contacts, text and more.</span>
+    <span class="feat-row"><img src="img/qrly/icon.png" alt="" width="40" height="40"><span class="btn sm">View app</span></span>
+  </span>
+  <img class="feat-shot" src="img/qrly/s1.jpg" alt="QRly screenshot" width="270" height="480" loading="lazy">
+</a><a class="feat" href="app/englishpocket/">
+  <span class="feat-text">
+    <span class="eyebrow">Education</span>
+    <span class="feat-name">English Pocket</span>
+    <span class="feat-sub">Learn English words and idioms with Arabic meanings, flashcards and quizzes.</span>
+    <span class="feat-row"><img src="img/englishpocket/icon.png" alt="" width="40" height="40"><span class="btn sm">View app</span></span>
+  </span>
+  <img class="feat-shot" src="img/englishpocket/s1.jpg" alt="English Pocket screenshot" width="270" height="480" loading="lazy">
+</a><a class="feat" href="app/pomodorofocus/">
+  <span class="feat-text">
+    <span class="eyebrow">Productivity</span>
+    <span class="feat-name">Pomodoro Focus</span>
+    <span class="feat-sub">Focus timer with breaks, session history, statistics and background sounds.</span>
+    <span class="feat-row"><img src="img/pomodorofocus/icon.png" alt="" width="40" height="40"><span class="btn sm">View app</span></span>
+  </span>
+  <img class="feat-shot" src="img/pomodorofocus/s1.jpg" alt="Pomodoro Focus screenshot" width="270" height="480" loading="lazy">
+</a></div>
+</section>
+
+<section class="wrap block" id="apps">
+  <div class="sec-head row"><h2 id="categories">All apps</h2><p class="count" aria-live="polite"></p></div>
+  <div class="chips" role="group" aria-label="Filter by category"><button type="button" class="chip" data-f="All" aria-pressed="true">All apps</button><button type="button" class="chip" data-f="Finance" aria-pressed="false">Finance</button><button type="button" class="chip" data-f="Productivity" aria-pressed="false">Productivity</button><button type="button" class="chip" data-f="Education" aria-pressed="false">Education</button><button type="button" class="chip" data-f="Lifestyle" aria-pressed="false">Lifestyle</button><button type="button" class="chip" data-f="Tools" aria-pressed="false">Tools</button></div>
+  <section class="cat-sec" data-sec="Finance">
+  <div class="sec-head"><h3>Finance</h3><p>Budgets, expenses, savings and loans, kept on your phone.</p></div>
+  <div class="grid"><a class="card" href="app/spendwise/" data-cat="Finance" data-name="spendwise offline expense and income tracker track income and expenses offline, with budgets, reports and recurring entries. finance">
+  <img class="ic" src="img/spendwise/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Spendwise</span>
+    <span class="c-sub">Offline expense and income tracker</span>
+    <span class="c-meta">Finance · 54 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/budgetly/" data-cat="Finance" data-name="budgetly monthly budget planner, offline plan a monthly budget by category, log spending and stay within your limits. finance">
+  <img class="ic" src="img/budgetly/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Budgetly</span>
+    <span class="c-sub">Monthly budget planner, offline</span>
+    <span class="c-meta">Finance · 54 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/splitly/" data-cat="Finance" data-name="splitly split group costs and settle up split costs with friends, roommates and trips, and see who owes whom, offline. finance">
+  <img class="ic" src="img/splitly/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Splitly</span>
+    <span class="c-sub">Split group costs and settle up</span>
+    <span class="c-meta">Finance · 54 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/subly/" data-cat="Finance" data-name="subly track subscriptions and renewals track subscriptions, see their real monthly cost and get renewal reminders. finance">
+  <img class="ic" src="img/subly/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Subly</span>
+    <span class="c-sub">Track subscriptions and renewals</span>
+    <span class="c-meta">Finance · 55 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/stash/" data-cat="Finance" data-name="stash save toward your goals, offline save toward several goals at once, see what it takes and celebrate milestones. finance">
+  <img class="ic" src="img/stash/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Stash</span>
+    <span class="c-sub">Save toward your goals, offline</span>
+    <span class="c-meta">Finance · 54 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/loanly/" data-cat="Finance" data-name="loanly installment and interest calculator calculate installments, total interest and a full payment schedule, offline. finance">
+  <img class="ic" src="img/loanly/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Loanly</span>
+    <span class="c-sub">Installment and interest calculator</span>
+    <span class="c-meta">Finance · 54 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a></div>
+</section><section class="cat-sec" data-sec="Productivity">
+  <div class="sec-head"><h3>Productivity</h3><p>Habits and focus, without the noise.</p></div>
+  <div class="grid"><a class="card" href="app/habitual/" data-cat="Productivity" data-name="habitual habit tracker with streaks build good habits with daily check-offs, streaks, a heatmap and reminders. productivity">
+  <img class="ic" src="img/habitual/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Habitual</span>
+    <span class="c-sub">Habit tracker with streaks</span>
+    <span class="c-meta">Productivity · 55 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/pomodorofocus/" data-cat="Productivity" data-name="pomodoro focus focus timer with breaks and stats focus timer with breaks, session history, statistics and background sounds. productivity">
+  <img class="ic" src="img/pomodorofocus/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Pomodoro Focus</span>
+    <span class="c-sub">Focus timer with breaks and stats</span>
+    <span class="c-meta">Productivity · 58 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a></div>
+</section><section class="cat-sec" data-sec="Education">
+  <div class="sec-head"><h3>Education</h3><p>Learn a little every day, even offline.</p></div>
+  <div class="grid"><a class="card" href="app/devpocket/" data-cat="Education" data-name="dev pocket offline cheat sheets for developers 58 offline developer cheat sheets: code examples, outputs and common mistakes. education">
+  <img class="ic" src="img/devpocket/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Dev Pocket</span>
+    <span class="c-sub">Offline cheat sheets for developers</span>
+    <span class="c-meta">Education · 49 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/englishpocket/" data-cat="Education" data-name="english pocket english vocabulary for arabic speakers learn english words and idioms with arabic meanings, flashcards and quizzes. education">
+  <img class="ic" src="img/englishpocket/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">English Pocket</span>
+    <span class="c-sub">English vocabulary for Arabic speakers</span>
+    <span class="c-meta">Education · 55 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/factly/" data-cat="Education" data-name="factly sourced facts, one new fact a day 61 short, sourced facts in 10 categories, with a new fact of the day, offline. education">
+  <img class="ic" src="img/factly/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Factly</span>
+    <span class="c-sub">Sourced facts, one new fact a day</span>
+    <span class="c-meta">Education · 49 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a></div>
+</section><section class="cat-sec" data-sec="Lifestyle">
+  <div class="sec-head"><h3>Lifestyle</h3><p>Everyday lists, receipts and car costs.</p></div>
+  <div class="grid"><a class="card" href="app/garage/" data-cat="Lifestyle" data-name="garage car fuel, costs and service log log fuel, expenses and maintenance for your cars, with service reminders. lifestyle">
+  <img class="ic" src="img/garage/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Garage</span>
+    <span class="c-sub">Car fuel, costs and service log</span>
+    <span class="c-meta">Lifestyle · 55 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/basket/" data-cat="Lifestyle" data-name="basket simple shopping list with totals shopping lists with quick add, a large-text shopping mode and running totals. lifestyle">
+  <img class="ic" src="img/basket/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Basket</span>
+    <span class="c-sub">Simple shopping list with totals</span>
+    <span class="c-meta">Lifestyle · 54 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a><a class="card" href="app/covered/" data-cat="Lifestyle" data-name="covered warranty and receipt tracker keep receipts and warranty dates in one place, with reminders before they end. lifestyle">
+  <img class="ic" src="img/covered/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">Covered</span>
+    <span class="c-sub">Warranty and receipt tracker</span>
+    <span class="c-meta">Lifestyle · 55 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a></div>
+</section><section class="cat-sec" data-sec="Tools">
+  <div class="sec-head"><h3>Tools</h3><p>Small utilities that do one job well.</p></div>
+  <div class="grid"><a class="card" href="app/qrly/" data-cat="Tools" data-name="qrly qr code scanner and generator scan and create qr codes on your phone: links, wi-fi, contacts, text and more. tools">
+  <img class="ic" src="img/qrly/icon.png" alt="" width="64" height="64" loading="lazy">
+  <span class="c-body">
+    <span class="c-name">QRly</span>
+    <span class="c-sub">QR code scanner and generator</span>
+    <span class="c-meta">Tools · 65 MB</span>
+  </span>
+  <span class="get" aria-hidden="true">Get</span>
+</a></div>
+</section>
+  <p class="empty" hidden>No apps match your search.</p>
+</section>
+
+<section class="trust">
+  <div class="wrap trust-in">
+    <div><span class="t-ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0M3 3l18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><h3>Works offline</h3><p>No internet permission. Everything runs on your device.</p></div>
+    <div><span class="t-ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><h3>No account</h3><p>Open the app and start. No sign-up, no email.</p></div>
+    <div><span class="t-ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>No ads or tracking</h3><p>No analytics SDKs and no ad networks, in any app.</p></div>
+    <div><span class="t-ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 7 9.5 17.5 4 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Verified downloads</h3><p>Every file is signed and listed with its SHA-256 checksum.</p></div>
+  </div>
+</section>
+
+<section class="wrap block steps">
+  <div class="sec-head"><h2>Install in three steps</h2><p>Works on Android 7.0 and newer.</p></div>
+  <ol class="steps-list">
+    <li><strong>Download</strong><span>Open an app page on your phone and tap Download APK.</span></li>
+    <li><strong>Allow</strong><span>If Android asks, allow your browser to install unknown apps.</span></li>
+    <li><strong>Install</strong><span>Open the file and tap Install. That's it.</span></li>
+  </ol>
+  <a class="more" href="install/">Full install guide</a>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand" href=""><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M10 11.5h12l-1.2 11a2 2 0 0 1-2 1.8h-5.6a2 2 0 0 1-2-1.8z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M13 11.5V10a3 3 0 0 1 6 0v1.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span>Sultan Apps</span></a>
+      <p>Free, offline Android apps by Mostafa Sultan. No accounts, no ads, no tracking.</p>
+    </div>
+    <div>
+      <h2>Store</h2>
+      <a href="#apps">All apps</a>
+      <a href="#categories">Categories</a>
+      <a href="install/">How to install</a>
+    </div>
+    <div>
+      <h2>Trust</h2>
+      <a href="https://mostafa-sultan7.github.io/apps-privacy/">Privacy policies</a>
+      <a href="install/#verify">Verify a download</a>
+      <a href="https://github.com/mostafa-sultan7/apps/releases">Release files</a>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <a href="mailto:mostafasultandev@gmail.com">mostafasultandev@gmail.com</a>
+    </div>
+  </div>
+  <div class="wrap legal">© 2026 Mostafa Sultan. Android is a trademark of Google LLC.</div>
+</footer>
+<script src="assets/store.js" defer></script>
 </body>
 </html>

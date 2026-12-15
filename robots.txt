@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mostafa-sultan7.github.io/apps/sitemap.xml
