@@ -30,8 +30,11 @@ a{color:var(--olive)}
 code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 h1,h2,h3{line-height:1.25;margin:0;font-family:var(--serif);font-weight:600;letter-spacing:-.015em}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:8px;z-index:100}
-.skip:focus{left:8px}
+.skip{position:absolute;top:8px;inset-inline-start:8px;transform:translateY(-200%);background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:8px;z-index:100}
+.skip:focus{transform:none}
+body{overflow-x:clip}
+.policy h2{font-size:20px;margin:26px 0 8px}.policy p,.policy li{color:var(--ink2)}.policy ul{padding-inline-start:20px}
+.plist{list-style:none;padding:0;margin:0;display:grid;gap:10px}.plist a{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;color:var(--ink)}.plist a:hover{box-shadow:var(--shadow)}
 :focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:8px}
 .muted{color:var(--mute)}.small{font-size:14px}
 
