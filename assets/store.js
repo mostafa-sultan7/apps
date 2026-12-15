@@ -21,7 +21,7 @@
     });
     chips.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === cat)));
     const count = document.querySelector('.count');
-    if (count) count.textContent = `${shown} ${shown === 1 ? 'app' : 'apps'}`;
+    if (count) count.textContent = shown === 1 ? count.dataset.one : count.dataset.many.replace('{n}', shown);
     document.querySelector('.empty').hidden = shown > 0;
   }
 
@@ -76,8 +76,9 @@
     const text = document.getElementById(b.dataset.copy).textContent;
     try {
       await navigator.clipboard.writeText(text);
-      b.querySelector('span').textContent = 'Copied';
-      setTimeout(() => { b.querySelector('span').textContent = 'Copy'; }, 1600);
+      const label = b.querySelector('span'), orig = label.textContent;
+      label.textContent = b.dataset.done;
+      setTimeout(() => { label.textContent = orig; }, 1600);
     } catch { /* clipboard unavailable: the checksum stays selectable */ }
   }));
 })();
