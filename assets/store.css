@@ -198,3 +198,6 @@ td code{font-size:12px;word-break:break-all}
 .foot-in a:hover{color:var(--ink)}
 .legal{color:var(--mute);font-size:13px;padding-bottom:32px}
 @media (max-width:760px){.foot-in{grid-template-columns:1fr 1fr}.foot-in>div:first-child{grid-column:1/-1}}
+.apps-top{padding-top:32px}
+.apps-top h1{font-size:clamp(26px,3vw,32px)}
+.apps-top .cat-sec:first-of-type{padding-top:20px}
