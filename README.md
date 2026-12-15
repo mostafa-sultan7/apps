@@ -1,6 +1,6 @@
 # Sultan Apps
 
-A small app store for 15 free, offline Android apps: https://mostafa-sultan7.github.io/apps/
+A small app store for 15 free, offline Android apps: https://mostafasultan.info/
 
 - Each app has its own page with screenshots, description, permissions, data safety and a direct APK download.
 - APK files are attached to the [v1.0.0 release](https://github.com/mostafa-sultan7/apps/releases/tag/v1.0.0); each app page lists the file's SHA-256.
